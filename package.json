@@ -1,0 +1,14 @@
+{
+  "name": "adr-renumber",
+  "version": "0.1.0",
+  "description": "Fix ADRs and specs that got the same number on parallel branches, and repair the citations that point at them",
+  "type": "module",
+  "bin": { "adr-renumber": "bin/adr-renumber.js" },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "repository": { "type": "git", "url": "git+https://github.com/mdnazmulislamkhan/adr-renumber.git" },
+  "keywords": ["adr", "architecture-decision-records", "spec-kit", "git", "cli"],
+  "author": "Md Nazmul Islam Khan",
+  "license": "MIT"
+}
